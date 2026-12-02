@@ -210,6 +210,8 @@ footer .shell{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
 .outcome{border-left:3px solid var(--signal);padding:4px 0 4px 22px;margin:8px 0 0}
 .outcome .big{font-family:var(--display);font-weight:700;font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:-0.03em;line-height:1.15;margin-bottom:10px}
 .outcome p{margin:0;color:var(--moss);max-width:58ch}
+.outcome p + p{margin-top:0.9em}
+.walk video{display:block;width:100%;height:auto;background:#000;border:1px solid var(--rule);border-radius:4px}
 
 .honest{background:var(--signal-quiet);padding:24px 26px;border-radius:4px}
 .honest h4{margin-bottom:8px}
@@ -264,10 +266,51 @@ footer .shell{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
 
 const BUILDS = [
   {
-    slug:"ledgermetrics",
-    name:"LedgerMetrics",
+    slug:"holiday-dashboard",
+    name:"Holiday Dashboard",
+    kind:"Agency-wide web app",
+    blurb:"Cyber 5 is the five days an ecommerce agency is judged on, and nobody could see across platforms whether a client was on plan that day. I made one screen for all 18 clients, plus a report builder that refuses to draft on bad data.",
+    meta:{ "Stack":"Apps Script, 5 data sources, Claude", "Built":"3 weeks, Nov 2026", "Status":"Every team member, Cyber 5" },
+    sub:"Combined projections across every ad platform, pacing against each client's spend plan, and alerts, plus an AI report builder with a human between it and the client. Built for the five busiest days of the year.",
+    spec:{ "Type":"Internal web app on Google Workspace", "Stack":"Apps Script, Google Ads, Meta, Microsoft Ads, attribution API, Shopify Flow, Claude API", "Timeline":"Spec to team rollout in three weeks, November 2026", "Built with":"Claude Code, with me as product owner" },
+    video:"video/holiday-dashboard-walkthrough.mp4",
+    poster:"video/holiday-dashboard-poster.jpg",
+    problem:[
+      "Cyber 5, Thanksgiving through Cyber Monday, is when an ecommerce agency earns its retainer. Budgets are at their highest, every hour matters, and clients expect performance updates at least daily: two on Thanksgiving, three on Black Friday, three on Cyber Monday, then a recap.",
+      "The hardest question of the week was also the simplest: is this client on plan today? Google, Meta and Microsoft each lived in their own interface, pacing lived in per-client spreadsheets, and nothing combined them into a projection of where the day would end. A campaign running hot at 6 AM or trending toward its budget cap was found when someone happened to look.",
+      "The client updates had the same problem in a different shape. Each one was assembled by hand from the platforms, the store and spreadsheets, and by my own estimate took 30 to 45 minutes. The year before, that process let errors through: a spend figure went to a client at nearly double the real number because it was pulled before the platform finished reporting, and recap tables went out with broken totals."
+    ],
+    built:[
+      "One dashboard for the agency's 18 ecommerce clients, built around two jobs: watching the day, and reporting on it.",
+      "<strong>Watching the day.</strong> An overview that sorts clients by who needs attention. A page per client with hour-by-hour performance against the same day last year, projected end-of-day spend combined across Google, Meta and Microsoft, and pacing against that client's own daily spend plan. For clients sending hourly store sales, it projects end-of-day sales too. Channel-level tables, alerts for campaigns trending toward a budget cap, product feed disapproval checks every two hours, and a scheduled check of each client's brand search results for ad coverage.",
+      "<strong>Reporting on it.</strong> A report builder that fills every number itself and runs data checks first. If a source is stale, missing, too early in the day, or the totals do not reconcile, it refuses to write the draft. Only then does it write the email, and it writes like the person sending it: each draft is modeled on a handful of that sender's own past client emails, so it reads the way they actually write to clients instead of like generic AI copy. It can only use numbers the dashboard has, and it saves the result as a Gmail draft. It never sends. A person reads every email before a client does.",
+      "I was the product owner, not the programmer. I set the requirements from what had gone wrong the year before, made every product decision, set up access to every platform, tested against real numbers, and approved every change. Claude Code wrote the code, backed by an offline suite of about 500 tests, and I read the parts that mattered as we worked through problems."
+    ],
+    flow:[
+      ["Data pulls","Timed jobs pull hourly spend and conversion value from Google Ads, Meta and Microsoft Ads, daily attributed revenue from the agency's attribution platform, and hourly store sales from clients who send them through Shopify Flow. Every source carries a freshness stamp. Stale data shows in yellow, never as zero."],
+      ["One client clock","A client can run several ad accounts in different time zones and currencies. Every account's hours are moved onto the client's clock, pacing stays in the client's own currency, and live campaign data is mapped to the attribution platform's channels, with new campaigns flagged as unmapped."],
+      ["Settled hours","Google's hourly data can lag by hours on Black Friday. An hour only counts once two pulls after it closed agree, so a late-reporting hour never reads as a spending drop and never fires a false alert."],
+      ["Projection and pacing","End-of-day spend and sales are projected from last year's hourly curve for the same day and compared to the client's spend plan. Comparisons are aligned by day of week, so Black Friday is measured against last Black Friday."],
+      ["Alerts and checks","Budget-cap and pacing alerts per client, with a Mark resolved step so a handled problem stays quiet unless it comes back. Feed disapprovals are checked every two hours and brand search coverage several times a day through Cyber 5."],
+      ["Daily log","One row per client per day. Attribution data restates for days afterward, so each row is rewritten for seven days and then frozen, and reports run on numbers that have stopped moving."],
+      ["Report builder","Fills the numbers, runs the data checks, and only then drafts the email from examples of the sender's past client emails. The result is saved as a draft in the sender's own Gmail for them to read, edit and send."],
+      ["Support desk","A Report a problem button and an automated health check open issues. Scheduled Claude Code sessions reproduce them offline and open fixes for me to approve, so I could stay on client work during the busiest week of the year."]
+    ],
+    outcome:{
+      big:"It changed decisions during Cyber 5, including one that ended in a client's highest-grossing day ever.",
+      body:["On one account, the combined spend and sales projections showed the client and me that the daily spend plan would leave topline revenue short, so we agreed to spend past the plan on Sunday and Cyber Monday. Cyber Monday became the highest-grossing day in that retailer's history. On another, spend took off in the early hours of Cyber Monday despite a seasonality adjustment. The dashboard showed it the moment I logged on, and it was fixed that morning before it wrecked the day's plan. Budget-cap alerts caught campaigns trending toward their caps several times over the week.","Every team member used it through Cyber 5, for about $1 in AI cost. The report builder's data checks stopped five drafts on stale or early data, and no known data errors reached clients. I used it for every client update I sent: 13 drafts at a median of 13 minutes each, including my own review and notes, against 30 to 45 minutes by hand. Net of the attempts that never became drafts, that was about 3 to 6 hours back over five days, measured against my own estimate of the hand-written time. It was built for one season, and it made the case for a permanent, lighter version."]
+    },
+    honest:{
+      h:"What I would do differently",
+      p:"Two things. I modeled the report builder on my own reporting, and that is mostly who used it: every teammate had the dashboard open during Cyber 5, but most kept writing their emails their own way, so all 13 of the builder's drafts were mine. Next time I would bring the other writers in before locking the format. And the alerts were too loud. The budget-cap catches were real, but 230 alerts fired during Cyber 5 and most cleared on their own before anyone needed to act. Alerts that fire that often get tuned out, so I would set thresholds on real data during the dry run instead of launching with the defaults."
+    }
+  },
+
+  {
+    slug:"calibmetrics",
+    name:"CalibMetrics",
     kind:"Google Workspace add-on",
-    blurb:"The agency paid $40,000 a year for a reporting connector that could not read the one data source the strategy actually ran on. I wrote the replacement.",
+    blurb:"The agency paid $40,000 a year for a reporting connector that could not read the one data source the strategy actually ran on. I made the replacement.",
     meta:{ "Stack":"Apps Script, REST", "Built":"3 months, 2026", "Status":"Company-wide" },
     sub:"Replacing a $40,000 a year reporting vendor with an add-on that reads the platform the vendor could not.",
     spec:{ "Type":"Google Workspace add-on", "Stack":"Apps Script, JavaScript, REST API, GitHub", "Shipped":"July 2026, full rollout August 1", "Distribution":"Private Google Workspace Marketplace" },
@@ -516,7 +559,7 @@ function home(){
   return `
   <div class="hero">
     <div class="shell">
-      <h1>I run $8.9M a year in ad spend. I also write the software that runs it.</h1>
+      <h1>I run $8.9M a year in ad spend. I also build the software that runs it.</h1>
       <div class="rule"></div>
       <p>Eight years in ecommerce performance marketing, currently Strategy Director across six retail clients. Somewhere in there I stopped waiting for the tools to exist.</p>
       <div class="proof">
@@ -529,8 +572,8 @@ function home(){
           <p>Product data generated for Google's AI shopping surfaces. One channel's platform-reported revenue tripled the week after it shipped.</p>
         </div>
         <div class="pf">
-          <div class="n"><b>6</b> in daily use</div>
-          <p>Tools and agent systems in use, for clients and for the agency.</p>
+          <div class="n"><b>18</b> clients, one screen</div>
+          <p>A holiday performance dashboard built in three weeks and used by every team member through Cyber 5.</p>
         </div>
       </div>
     </div>
@@ -572,7 +615,7 @@ function home(){
       <div class="aboutgrid">
         <div>
           <p class="lede" style="color:#DCE6E1">Most of what I have built started the same way. Something was broken or expensive, it had been that way for a while, and it was clear nobody was going to fix it.</p>
-          <p>LedgerMetrics exists because a $40,000 a year contract was doing a worse job than a thing I could write. Highlighted exists because thousands of products were invisible to a surface that was about to matter and no tool filled the gap. Loose Ends exists because I forget things, and every product built for that problem asks you to remember to use it.</p>
+          <p>CalibMetrics exists because a $40,000 a year contract was doing a worse job than a thing I could build. The holiday dashboard exists because the busiest five days of the year were run on copy, paste and screenshots. Highlighted exists because thousands of products were invisible to a surface that was about to matter and no tool filled the gap. Loose Ends exists because I forget things, and every product built for that problem asks you to remember to use it.</p>
           <p>The marketing came first. I have spent eight years running paid acquisition for ecommerce retailers, and I am currently Strategy Director at a performance marketing agency, responsible for strategy across six clients, two account managers, and $8.9M in annual media. That work is where the problems come from. I am not a developer who learned marketing. I am the person who knew exactly which thing was broken and decided to stop waiting.</p>
           <p>My degree is in Communication Technology and New Media from <strong>Ohio State</strong>, specialized in Human-Computer Interaction, which is a longer way of saying that how people and systems meet has been the interesting question since before it was the job.</p>
           <p>Outside of work I am offensive coordinator for a fourth grade football team and sit on the board as game day coordinator. Same instinct, different Saturday.</p>
@@ -622,6 +665,12 @@ function caseStudy(b){
 
   <div class="csbody">
     <div class="shell">
+      ${b.video ? `<div class="block rise walk">
+        <h2>Walkthrough</h2>
+        <video controls playsinline preload="metadata" src="${b.video}"${b.poster ? ` poster="${b.poster}"` : ''}></video>
+        <p class="scrub">Recorded on a demo copy with invented clients and numbers. Narration: Alba, Pocket TTS by Kyutai (CC BY 4.0).</p>
+      </div>` : ''}
+
       <div class="block rise">
         <h2>The problem</h2>
         <div class="narrow">${b.problem.map(p=>`<p>${p}</p>`).join('')}</div>
@@ -647,7 +696,7 @@ function caseStudy(b){
         <h2>What happened</h2>
         <div class="outcome">
           <div class="big">${b.outcome.big}</div>
-          <p>${b.outcome.body}</p>
+          ${[].concat(b.outcome.body).map(p=>`<p>${p}</p>`).join('')}
         </div>
       </div>
 
