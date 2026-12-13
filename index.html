@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kyle Myers</title>
+<meta name="claude:search" content="Portfolio site of a performance marketing strategist who builds internal software. A home page lists builds and results, and each build opens a case study with the problem, how it works, outcomes and lessons. Dark pine and warm paper colors with clean sans headings and serif body text. Also a resume site, personal website or work portfolio.">
 <meta name="description" content="Performance marketing strategist who builds the software behind the work. Ecommerce paid media, product feeds, attribution, and the tools that run them.">
 <link rel="canonical" href="https://kyle-myers94.github.io/">
 <meta name="theme-color" content="#FBFAF8" media="(prefers-color-scheme: light)">
@@ -311,9 +312,9 @@ const BUILDS = [
     name:"CalibMetrics",
     kind:"Google Workspace add-on",
     blurb:"The agency paid $40,000 a year for a reporting connector that could not read the one data source the strategy actually ran on. I made the replacement.",
-    meta:{ "Stack":"Apps Script, REST", "Built":"3 months, 2026", "Status":"Company-wide" },
+    meta:{ "Stack":"Apps Script, REST", "Built":"3 months, 2026", "Status":"Company-wide, 18 clients" },
     sub:"Replacing a $40,000 a year reporting vendor with an add-on that reads the platform the vendor could not.",
-    spec:{ "Type":"Google Workspace add-on", "Stack":"Apps Script, JavaScript, REST API, GitHub", "Shipped":"July 2026, full rollout August 1", "Distribution":"Private Google Workspace Marketplace" },
+    spec:{ "Type":"Google Workspace add-on, private Marketplace", "Stack":"Apps Script, JavaScript, REST API, Google Sheets, GitHub, clasp, Node.js tests, Playwright", "Shipped":"July 2026, full rollout August 1", "Built with":"Claude and Claude Code, with me reviewing, merging and deploying every change" },
     problem:[
       "Every client report at the agency was assembled from two places that disagreed with each other. Ad platform numbers came out of a paid connector at $40,000 a year. The numbers the strategy team actually made decisions on came out of the agency's own attribution platform, which the connector had no integration for.",
       "So the reporting workflow was: pull what the connector could reach, then open a second system, then reconcile by hand. Every account. Every month. The two sets of numbers were built on different attribution, so the reconciling was judgment work, not clerical work, and it fell on the people whose time was worth the most.",
@@ -321,25 +322,29 @@ const BUILDS = [
     ],
     built:[
       "A Google Workspace add-on that pulls attribution data directly into the sheet where the report already lives. A strategist opens a client's reporting workbook, picks a date range and a set of accounts from a sidebar, and the data arrives in the sheet with the same attribution model the strategy is built on.",
-      "The part that made it usable rather than clever was auto-discovery. The add-on reads which accounts and campaigns exist rather than making anyone configure them, so a new client is set up by opening a sheet instead of by editing a config."
+      "The part that made it usable rather than clever was auto-discovery. It reads each sheet's channel blocks from their headers, lists the accounts the agency's key can see, and finds the campaigns running in a channel for a date range, so a new client is set up with a row in a control sheet instead of a code change.",
+      "The part that made it trustworthy came later: a layer that checks the sheets against the source every day and repairs what has drifted, usually before anyone has to report it."
     ],
     flow:[
       ["Sidebar UI","A Google Sheets add-on sidebar built with Apps Script HTML service. Date range, account selection, and metric set. State persists per workbook."],
-      ["Auto-discovery","On open, the add-on queries the attribution API for the accounts and campaigns available to that user and populates the selectors, so nothing is hardcoded per client."],
+      ["Auto-discovery","The add-on lists the attribution accounts the agency's key can see, reads each sheet's channel blocks from its headers, and scans a date range for the campaigns running in a channel, so nothing is hardcoded per client."],
       ["Authenticated pull","Requests go to the attribution platform's REST API with credentials held in <code>PropertiesService</code>, never in the sheet or the source."],
       ["Shaping and write","Responses are normalized into a flat table and written to named ranges in one batched <code>setValues</code> call rather than cell by cell, which is the difference between a two second pull and a two minute one."],
-      ["Scheduled refresh","Time-driven triggers re-run saved pulls on a schedule, so a workbook is current before anyone opens it."],
-      ["Recurring pulls","A scheduler layer lets a user save a pull definition and have it repeat, which is what turned the tool from a fetcher into infrastructure."],
+      ["Scheduled refresh","Ten time-driven triggers, timed to the attribution platform's own data syncs, refresh every raw data tab and every recurring pull three times a day, so a workbook is current before anyone opens it. Failed calls retry, a follow-up sweep re-runs only what failed, a run that dies partway is restarted, and a long run hands the rest to a continuation run instead of hitting the time limit."],
+      ["Recurring pulls","A scheduler layer lets a user save a pull definition and have it repeat, which is what turned the tool from a fetcher into infrastructure. 88 are running today."],
       ["Anchored targets","Each recurring pull is pinned to its block of data with hidden Developer Metadata on the block's row and column. When someone inserts or deletes rows or columns in a client sheet, the pull follows its data instead of writing to a cell the data has left. If an anchor is ever lost, a date guard stops the run before anything is written."],
-      ["Configuration, not code","Client and team settings live in Script Properties alongside the credentials, so standing the add-on up for another team is a configuration change rather than a code change."]
+      ["Checking against the source","Every run writes to a run log. Twice a day, each sheet's totals for yesterday and month to date are compared with the attribution platform, and anything that has drifted goes into a repair queue. The engine re-pulls the drifting range every 15 minutes and checks the result against the source again before it counts as fixed. A deeper sweep covers 13 months of history the daily runs no longer touch."],
+      ["Support runs","Scheduled Claude runs read the run and error logs, run a triage script, queue repairs, and email me only when something needs a person. They ran hourly through Cyber 5. Anyone on the team can also press Check This Sheet to compare a sheet with the source and queue a fix."],
+      ["Configuration, not code","Every deployment setting, from file IDs to the API key, lives in Script Properties, so the code holds nothing agency-specific. Adding a client is a configuration change, not a code change."]
     ],
     outcome:{
       big:"A $40,000 a year contract retired, and company-wide adoption inside two weeks.",
-      body:"Soft launched in July 2026 and fully integrated across the agency on August 1. It is now the default way reports get built, and it does the thing the paid vendor never did, which is read the attribution platform the agency's own strategy depends on."
+      body:["Soft launched in July 2026 and fully integrated across the agency on August 1. It is now the default way reports get built, and it does the thing the paid vendor never did, which is read the attribution platform the agency's own strategy depends on.",
+      "Today it keeps 18 client accounts current: 23 raw data tabs and 88 recurring pulls, each refreshed three times a day. Since mid-November the checking layer has queued 307 repairs, all but five of them on its own, and 266 were re-pulled and verified against the source. When the attribution platform moved its API to a new domain and every pull broke, the fix shipped the same night. The code now carries 238 automated tests and 31 merged pull requests since late October."]
     },
     honest:{
       h:"What I would do differently",
-      p:"I built this for three months in the Apps Script editor with no version control and no tests, and it went company-wide in that state. That caught up with me on October 20, when a column change in a client's reporting sheet left a recurring pull pointed one column off its data. It read revenue figures as dates and backfilled 20,746 rows of junk going back to 1970. So I went back and did what should have come first: a date guard that stops a run when the data under it does not look like dates, a run lock so two scheduled pulls cannot overlap, and redaction that keeps sensitive values out of the logs. Then I moved the code into a private GitHub repository with a test suite and fixed the root cause, so every recurring pull is now anchored to its data and follows it when rows or columns move. Every change now goes through a pull request and the tests before it ships. None of that was hard. It was just easy to skip while nothing had broken, and retrofitting it onto a tool people use every day is slower than starting with it. Production deploys stay a manual step on purpose, and that part I would keep."
+      p:"I built it to pull data correctly, not to notice when the data stopped being correct. A sheet is a snapshot, and the platform behind it keeps moving: late data, restated history, regrouped channels, outages. By mid-November there had been 10 confirmed cases since August where a number in a client sheet went wrong after a pull that was right when it ran, and in most of them a person caught it on deadline. The fix was almost never code, just a re-pull. Next time the run log, the check against the source and the re-pull-and-verify step come on day one, before features.</p><p>The other lesson came from the same habit of skipping what had not broken yet. I built for three months with no version control and no tests, and on October 20 a column change left a recurring pull one column off its data. It read revenue as dates and backfilled 20,746 rows of junk going back to 1970. After that I added a date guard, a run lock and log redaction, anchored every pull to its data, and moved the code into a private GitHub repository with tests. Since mid-November every code change goes through a pull request with the test suite run before merge, and I review, merge and deploy each one by hand. Two urgent fixes before that went into the live editor first and the repository after, which taught me that keeping production and the repository identical only works if hotfixes take the same path."
     }
   },
 
