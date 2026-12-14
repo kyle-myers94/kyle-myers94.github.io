@@ -1,36 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="robots" content="noindex">
-<title>og-image source</title>
-<!-- Source for og-image.png. Render at 1200x630 with Playwright:
-     page.setViewportSize({width:1200,height:630}); page.goto('og-image.html'); page.screenshot({path:'og-image.png'}) -->
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&display=block" rel="stylesheet">
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>og-image source</title>
+<!-- Source for og-image.png. Render at 1200x630 with Playwright and screenshot to og-image.png. December 13: navy and sky redesign. -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&display=block" rel="stylesheet">
 <style>
-*{box-sizing:border-box}
-html,body{margin:0;width:1200px;height:630px;overflow:hidden}
-body{background:#0B2821;color:#FBFDFC;font-family:'Archivo',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.card{display:grid;grid-template-columns:minmax(0,1fr) 389px;gap:64px;padding:72px;height:100%}
-.text{display:flex;flex-direction:column;justify-content:space-between;min-width:0}
-.mark{font-weight:700;font-size:30px;letter-spacing:-0.02em}
-.mark span{color:#9FB5AC;font-weight:400}
-h1{font-weight:700;font-size:62px;line-height:0.99;letter-spacing:-0.04em;margin:0;max-width:15ch}
-.rule{width:64px;height:3px;background:#2563EB;margin-top:30px}
-.frame{border:1px solid #1E453B;background:#071C17;padding:10px;height:486px}
-.frame img{display:block;width:100%;height:100%;object-fit:cover}
-</style>
-</head>
-<body>
-<div class="card">
-  <div class="text">
-    <div class="mark">Kyle Myers <span>/ Miamisburg, Ohio</span></div>
-    <div>
-      <h1>I run $8.9M a year in ad spend. I also build the software that runs it.</h1>
-      <div class="rule"></div>
-    </div>
-  </div>
-  <div class="frame"><img src="kyle.jpg" alt=""></div>
-</div>
-</body>
-</html>
+body{margin:0;width:1200px;height:630px;background:#13233F;font-family:'Archivo',system-ui,sans-serif;color:#FBFCFE;position:relative;overflow:hidden}
+.n{position:absolute;left:72px;top:72px;font-size:28px;font-weight:700;letter-spacing:-.02em}.n span{font-weight:500;color:#9AA7BD}
+.e{position:absolute;left:72px;top:190px;font-size:22px;font-weight:500;color:#5BC0EB}
+h1{position:absolute;left:72px;top:228px;width:590px;text-wrap:balance;margin:0;font-size:60px;line-height:1.02;letter-spacing:-.04em;font-weight:700}
+.r{position:absolute;left:72px;bottom:72px;width:64px;height:4px;background:#5BC0EB}
+.p{position:absolute;right:72px;top:72px;width:388px;height:486px;border:1px solid #2A3B5C;padding:10px;background:#0E1A30}
+.p img{width:100%;height:100%;object-fit:cover;display:block}
+</style></head><body>
+<div class="n">Kyle Myers <span>/ Miamisburg, Ohio</span></div>
+<div class="e">Applied AI, solutions and implementation</div>
+<h1>I run $8.9M a year in ad spend. I also build the tools my team runs it on.</h1>
+<div class="r"></div>
+<div class="p"><img src="kyle.jpg"></div>
+</body></html>
