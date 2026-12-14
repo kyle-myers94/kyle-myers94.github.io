@@ -4,41 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kyle Myers</title>
-<meta name="claude:search" content="Portfolio site of a performance marketing strategist who builds internal software. A home page lists builds and results, and each build opens a case study with the problem, how it works, outcomes and lessons. Dark pine and warm paper colors with clean sans headings and serif body text. Also a resume site, personal website or work portfolio.">
-<meta name="description" content="Performance marketing strategist who builds the software behind the work. Ecommerce paid media, product feeds, attribution, and the tools that run them.">
+<meta name="claude:search" content="Portfolio site of a performance marketing strategist who builds internal software. A home page lists builds and results, and each build opens a case study with the problem, how it works, outcomes and lessons. Deep navy and warm paper colors with a sky blue accent, clean sans headings and serif body text. Also a resume site, personal website or work portfolio.">
+<meta name="description" content="Ecommerce marketer who builds AI-assisted tools for the work: dashboards, agents and data products used across a performance agency. Open to applied AI, solutions and implementation roles.">
 <link rel="canonical" href="https://kyle-myers94.github.io/">
-<meta name="theme-color" content="#FBFAF8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0E100F" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C111B" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kyle Myers">
 <meta property="og:title" content="Kyle Myers">
-<meta property="og:description" content="Performance marketing strategist who builds the software behind the work. Ecommerce paid media, product feeds, attribution, and the tools that run them.">
+<meta property="og:description" content="Ecommerce marketer who builds AI-assisted tools for the work: dashboards, agents and data products used across a performance agency. Open to applied AI, solutions and implementation roles.">
 <meta property="og:url" content="https://kyle-myers94.github.io/">
 <meta property="og:image" content="https://kyle-myers94.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kyle Myers. I run $8.9M a year in ad spend. I also build the software that runs it.">
+<meta property="og:image:alt" content="Kyle Myers. I run $8.9M a year in ad spend. I also build the tools my team runs it on.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kyle Myers">
-<meta name="twitter:description" content="Performance marketing strategist who builds the software behind the work. Ecommerce paid media, product feeds, attribution, and the tools that run them.">
+<meta name="twitter:description" content="Ecommerce marketer who builds AI-assisted tools for the work: dashboards, agents and data products used across a performance agency. Open to applied AI, solutions and implementation roles.">
 <meta name="twitter:image" content="https://kyle-myers94.github.io/og-image.png">
-<meta name="twitter:image:alt" content="Kyle Myers. I run $8.9M a year in ad spend. I also build the software that runs it.">
+<meta name="twitter:image:alt" content="Kyle Myers. I run $8.9M a year in ad spend. I also build the tools my team runs it on.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#FBFAF8;
-  --ink:#1A1C1B;
-  --pine:#0B2821;
-  --pine-deep:#071C17;
-  --moss:#5B6A63;
-  --signal:#2563EB;
-  --signal-quiet:#ECF1FD;
-  --rule:#DFDBD3;
-  --rule-dark:#1E453B;
+  --paper:#F7F5F0;
+  --ink:#141A24;
+  --pine:#13233F;
+  --pine-deep:#0E1A30;
+  --moss:#5A6375;
+  --signal:#176A91;
+  --signal-quiet:#E7F1F7;
+  --sky:#5BC0EB;
+  --rule:#DDD8CE;
+  --rule-dark:#2A3B5C;
 
   --display:'Archivo',system-ui,sans-serif;
   --body:'Source Serif 4',Georgia,serif;
@@ -48,17 +49,17 @@
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --paper:#0E100F; --ink:#EDEBE6; --moss:#96A099;
-    --rule:#262A28; --rule-dark:#26473E;
-    --signal:#7BA1FF; --signal-quiet:#131C2E;
-    --pine:#0A241E; --pine-deep:#061713;
+    --paper:#0C111B; --ink:#E9ECF2; --moss:#98A2B5;
+    --rule:#222A38; --rule-dark:#2A3B5C;
+    --signal:#6CC7EE; --signal-quiet:#12202E;
+    --pine:#13233F; --pine-deep:#0A1324;
   }
 }
 :root[data-theme="dark"]{
-  --paper:#0E100F; --ink:#EDEBE6; --moss:#96A099;
-  --rule:#262A28; --rule-dark:#26473E;
-  --signal:#7BA1FF; --signal-quiet:#131C2E;
-  --pine:#0A241E; --pine-deep:#061713;
+  --paper:#0C111B; --ink:#E9ECF2; --moss:#98A2B5;
+  --rule:#222A38; --rule-dark:#2A3B5C;
+  --signal:#6CC7EE; --signal-quiet:#12202E;
+  --pine:#13233F; --pine-deep:#0A1324;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -102,18 +103,29 @@ strong{font-weight:600}
 @media(max-width:620px){.barlinks a:nth-child(1){display:none}}
 
 /* ---------- hero ---------- */
-.hero{background:var(--pine);color:#F2F5F3;padding:clamp(64px,11vw,132px) 0 clamp(52px,8vw,92px)}
-.hero h1{color:#FBFDFC;max-width:15ch}
-.hero .rule{width:64px;height:3px;background:var(--signal);margin:30px 0 26px}
-.hero p{color:#BFCFC8;max-width:54ch;font-size:clamp(1.08rem,1.7vw,1.24rem);line-height:1.58}
+.hero{background:var(--pine);color:#F2F4F8;padding:clamp(64px,11vw,132px) 0 clamp(52px,8vw,92px)}
+.hero h1{color:#FBFCFE;max-width:15ch}
+.hero .lead{display:grid;gap:40px}
+@media(min-width:1000px){.hero{padding-top:clamp(56px,6vw,88px)}.hero h1{max-width:21ch}.hero .lead{grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:56px;align-items:start}.hero .lead p{margin-top:0}}
+@media(max-width:620px){.sechead .note br{display:none}.mark span{display:none}}
+.shot{display:block;text-decoration:none;color:#9AA7BD;animation:lift 900ms cubic-bezier(.2,.7,.3,1) 200ms both}
+.shot span.f{display:block;border:1px solid #2A3B5C;border-radius:8px;overflow:hidden;box-shadow:0 30px 70px -28px rgba(0,0,0,.7);transition:transform 220ms ease,border-color 220ms ease}
+.shot img{width:100%;height:auto}
+.shot:hover span.f{transform:translateY(-3px);border-color:var(--sky)}
+.shot span.c{display:block;font-family:var(--display);font-size:0.82rem;margin-top:12px}
+.shot:hover span.c{color:#FBFCFE}
+@keyframes lift{from{opacity:0;transform:translateY(16px)}}
+@media (prefers-reduced-motion: reduce){.shot{animation:none}.shot span.f{transition:none}}
+.hero .rule{width:64px;height:3px;background:var(--sky);margin:30px 0 26px}
+.hero p{color:#B9C3D4;max-width:54ch;font-size:clamp(1.08rem,1.7vw,1.24rem);line-height:1.58}
 .hero .proof{
   margin-top:clamp(36px,5vw,58px);border-top:1px solid var(--rule-dark);
   padding-top:26px;display:grid;gap:26px;
 }
 @media(min-width:760px){.hero .proof{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}}
-.pf .n{font-family:var(--display);font-weight:700;font-size:clamp(1.55rem,2.8vw,2rem);color:#FBFDFC;letter-spacing:-0.03em;font-variant-numeric:tabular-nums}
-.pf .n b{color:var(--signal);font-weight:700}
-.pf p{margin:5px 0 0;font-size:0.94rem;line-height:1.5;color:#9FB5AC}
+.pf .n{font-family:var(--display);font-weight:700;font-size:clamp(1.55rem,2.8vw,2rem);color:#FBFCFE;letter-spacing:-0.03em;font-variant-numeric:tabular-nums}
+.pf .n b{color:var(--sky);font-weight:700}
+.pf p{margin:5px 0 0;font-size:0.94rem;line-height:1.5;color:#9AA7BD}
 
 /* ---------- sections ---------- */
 section{padding:clamp(54px,8vw,96px) 0}
@@ -136,7 +148,15 @@ section{padding:clamp(54px,8vw,96px) 0}
 }
 .build:hover{background:var(--signal-quiet);padding-left:14px;padding-right:14px}
 .build h3{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.build h3 .kind{font-family:var(--display);font-size:0.74rem;font-weight:600;color:var(--signal);letter-spacing:0.01em;border:1px solid currentColor;border-radius:3px;padding:2px 7px;position:relative;top:-2px}
+.build h3 .kind{font-family:var(--display);font-size:0.82rem;font-weight:500;color:var(--moss);letter-spacing:0}
+.hero .eyebrow{font-family:var(--display);font-size:0.9rem;font-weight:500;color:var(--sky);margin:0 0 26px;max-width:none;letter-spacing:0}
+.also{margin-top:34px}
+.also h4{font-size:0.86rem;font-weight:600;color:var(--moss);margin-bottom:6px}
+.also a{display:grid;gap:4px;text-decoration:none;color:inherit;border-bottom:1px solid var(--rule);padding:14px 0}
+@media(min-width:840px){.also a{grid-template-columns:220px minmax(0,1fr);gap:44px;align-items:baseline}}
+.also a b{font-family:var(--display);font-weight:600;font-size:1.02rem;letter-spacing:-0.01em}
+.also a span{color:var(--moss);font-size:0.98rem;line-height:1.55}
+.also a:hover b{color:var(--signal)}
 .build p{margin:0;max-width:60ch;color:var(--moss);font-size:1.01rem;line-height:1.58}
 .build .meta{font-family:var(--display);font-size:0.83rem;color:var(--moss);line-height:1.7}
 .build .meta div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dotted var(--rule);padding:3px 0}
@@ -152,20 +172,20 @@ section{padding:clamp(54px,8vw,96px) 0}
 .res .who{font-size:0.86rem;color:var(--moss);font-family:var(--display);margin-top:6px}
 
 /* ---------- about ---------- */
-.about{background:var(--pine-deep);color:#E8EFEB}
-.about h2{color:#FBFDFC}
+.about{background:var(--pine-deep);color:#E6EBF3}
+.about h2{color:#FBFCFE}
 .about .sechead{border-bottom-color:var(--rule-dark)}
-.about .sechead .note{color:#8BA298}
+.about .sechead .note{color:#8C99B0}
 .aboutgrid{display:grid;gap:34px}
 @media(min-width:860px){.aboutgrid{grid-template-columns:minmax(0,1fr) 260px;gap:58px;align-items:start}}
-.about p{color:#C3D2CB;max-width:62ch}
-.about strong{color:#FBFDFC;font-weight:600}
-.portrait{border:1px solid var(--rule-dark);background:#0A241E;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+.about p{color:#C3CCDA;max-width:62ch}
+.about strong{color:#FBFCFE;font-weight:600}
+.portrait{border:1px solid var(--rule-dark);background:#0F1D35;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
 .portrait img{width:100%;height:100%;object-fit:cover}
-.portrait .ph{font-family:var(--display);font-size:0.8rem;color:#6F8880;line-height:1.6}
-.facts{margin-top:22px;font-family:var(--display);font-size:0.86rem;color:#9FB5AC}
+.portrait .ph{font-family:var(--display);font-size:0.8rem;color:#6F7D96;line-height:1.6}
+.facts{margin-top:22px;font-family:var(--display);font-size:0.86rem;color:#9AA7BD}
 .facts div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--rule-dark);padding:7px 0}
-.facts div b{font-weight:500;color:#E8EFEB;text-align:right}
+.facts div b{font-weight:500;color:#E6EBF3;text-align:right}
 
 /* ---------- contact ---------- */
 .contact{border-top:1px solid var(--rule)}
@@ -184,16 +204,16 @@ footer{border-top:1px solid var(--rule);padding:26px 0 46px;font-size:0.84rem;co
 footer .shell{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 /* ---------- case study ---------- */
-.cshead{background:var(--pine);color:#F2F5F3;padding:clamp(46px,7vw,86px) 0 clamp(34px,5vw,56px)}
-.csback{font-family:var(--display);font-size:0.86rem;font-weight:500;color:#9FB5AC;text-decoration:none;display:inline-block;margin-bottom:26px;border-bottom:1.5px solid transparent;padding-bottom:2px}
-.csback:hover{color:#FBFDFC;border-bottom-color:var(--signal)}
-.cshead h1{font-size:clamp(2.1rem,5vw,3.6rem);color:#FBFDFC;max-width:18ch}
-.cshead .sub{color:#BFCFC8;font-size:clamp(1.04rem,1.6vw,1.18rem);margin-top:18px;max-width:56ch;line-height:1.55}
+.cshead{background:var(--pine);color:#F2F4F8;padding:clamp(46px,7vw,86px) 0 clamp(34px,5vw,56px)}
+.csback{font-family:var(--display);font-size:0.86rem;font-weight:500;color:#9AA7BD;text-decoration:none;display:inline-block;margin-bottom:26px;border-bottom:1.5px solid transparent;padding-bottom:2px}
+.csback:hover{color:#FBFCFE;border-bottom-color:var(--sky)}
+.cshead h1{font-size:clamp(2.1rem,5vw,3.6rem);color:#FBFCFE;max-width:18ch}
+.cshead .sub{color:#B9C3D4;font-size:clamp(1.04rem,1.6vw,1.18rem);margin-top:18px;max-width:56ch;line-height:1.55}
 .spec{margin-top:clamp(30px,4vw,46px);border-top:1px solid var(--rule-dark);padding-top:22px;
   display:grid;gap:16px;font-family:var(--display);font-size:0.86rem}
 @media(min-width:720px){.spec{grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}}
-.spec div span{display:block;color:#7F9890;margin-bottom:3px;font-size:0.78rem}
-.spec div b{font-weight:500;color:#E8EFEB;line-height:1.45;display:block}
+.spec div span{display:block;color:#8390A8;margin-bottom:3px;font-size:0.78rem}
+.spec div b{font-weight:500;color:#E6EBF3;line-height:1.45;display:block}
 
 .csbody{padding:clamp(48px,7vw,84px) 0 0}
 .block{margin-bottom:clamp(42px,6vw,68px)}
@@ -222,6 +242,18 @@ footer .shell{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
 
 .scrub{font-size:0.86rem;color:var(--moss);font-style:italic;border-top:1px solid var(--rule);padding-top:14px;margin-top:8px}
 
+.block{scroll-margin-top:84px}
+.rail{display:none}
+@media(min-width:1100px){.csgrid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:72px;align-items:start}.rail{display:block;align-self:stretch}}
+.railin{position:sticky;top:88px;border-top:3px solid var(--signal);padding-top:16px}
+.rk{display:block;font-family:var(--display);font-size:0.78rem;font-weight:600;color:var(--moss);margin:0 0 6px}
+.rb{font-family:var(--display);font-weight:600;font-size:1.02rem;line-height:1.38;margin:0 0 28px;letter-spacing:-0.01em}
+.rail nav a{display:block;font-family:var(--display);font-size:0.9rem;color:var(--moss);text-decoration:none;padding:7px 0;border-bottom:1px solid var(--rule)}
+.rail nav a:hover{color:var(--signal)}
+.figs{display:grid;gap:26px;margin-top:30px}
+.figs figure{margin:0}
+.figs img{width:100%;height:auto;border:1px solid var(--rule);border-radius:6px}
+.figs figcaption{font-family:var(--display);font-size:0.86rem;color:var(--moss);margin-top:9px;max-width:62ch}
 .nextcs{border-top:1px solid var(--rule);margin-top:clamp(40px,6vw,70px);padding:30px 0 clamp(50px,7vw,80px)}
 .nextcs a{text-decoration:none;display:block}
 .nextcs .k{font-family:var(--display);font-size:0.8rem;color:var(--moss);margin-bottom:6px}
@@ -249,6 +281,7 @@ footer .shell{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
       <a href="#/#work">Work</a>
       <a href="#/#results">Results</a>
       <a href="#/#about">About</a>
+      <a href="Kyle_Myers_Resume.pdf" target="_blank" rel="noopener">Resume</a>
     </nav>
   </div>
 </div>
@@ -267,14 +300,15 @@ footer .shell{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
 
 const BUILDS = [
   {
-    slug:"holiday-dashboard",
+    slug:"holiday-dashboard", featured:true,
     name:"Holiday Dashboard",
     kind:"Agency-wide web app",
-    blurb:"Cyber 5 is the five days an ecommerce agency is judged on, and nobody could see across platforms whether a client was on plan that day. I made one screen for all 18 clients, plus a report builder that refuses to draft on bad data.",
+    blurb:"Cyber 5 is the week an ecommerce agency gets judged on, and nobody could see across platforms whether a client was on plan that day. I made one screen for all 18 clients, plus an AI report writer that won't draft from bad data.",
     meta:{ "Stack":"Apps Script, 5 data sources, Claude", "Built":"3 weeks, Nov 2026", "Status":"Every team member, Cyber 5" },
     sub:"Combined projections across every ad platform, pacing against each client's spend plan, and alerts, plus an AI report builder with a human between it and the client. Built for the five busiest days of the year.",
     spec:{ "Type":"Internal web app on Google Workspace", "Stack":"Apps Script, Google Ads, Meta, Microsoft Ads, attribution API, Shopify Flow, Claude API", "Timeline":"Spec to team rollout in three weeks, November 2026", "Built with":"Claude Code, with me as product owner" },
     video:"video/holiday-dashboard-walkthrough.mp4",
+    figs:[["hd-refusal.jpg",1200,377,"The report builder refusing to draft: month-to-date spend in the daily log doesn't match the attribution platform, so it asks for a fix first. Demo copy, invented numbers."],["hd-draft.jpg",1200,750,"A draft it did write, modeled on the sender's past client emails and saved to their Gmail for review. Demo copy, invented client and numbers."]],
     poster:"video/holiday-dashboard-poster.jpg",
     problem:[
       "Cyber 5, Thanksgiving through Cyber Monday, is when an ecommerce agency earns its retainer. Budgets are at their highest, every hour matters, and clients expect performance updates at least daily: two on Thanksgiving, three on Black Friday, three on Cyber Monday, then a recap.",
@@ -284,7 +318,7 @@ const BUILDS = [
     built:[
       "One dashboard for the agency's 18 ecommerce clients, built around two jobs: watching the day, and reporting on it.",
       "<strong>Watching the day.</strong> An overview that sorts clients by who needs attention. A page per client with hour-by-hour performance against the same day last year, projected end-of-day spend combined across Google, Meta and Microsoft, and pacing against that client's own daily spend plan. For clients sending hourly store sales, it projects end-of-day sales too. Channel-level tables, alerts for campaigns trending toward a budget cap, product feed disapproval checks every two hours, and a scheduled check of each client's brand search results for ad coverage.",
-      "<strong>Reporting on it.</strong> A report builder that fills every number itself and runs data checks first. If a source is stale, missing, too early in the day, or the totals do not reconcile, it refuses to write the draft. Only then does it write the email, and it writes like the person sending it: each draft is modeled on a handful of that sender's own past client emails, so it reads the way they actually write to clients instead of like generic AI copy. It can only use numbers the dashboard has, and it saves the result as a Gmail draft. It never sends. A person reads every email before a client does.",
+      "<strong>Reporting on it.</strong> A report builder that fills every number itself and runs data checks first. If a source is stale, missing, too early in the day, or the totals don't reconcile, it refuses to write the draft. Only then does it write the email, and it writes like the person sending it: each draft is modeled on a handful of that sender's own past client emails, so it reads the way they actually write to clients instead of like generic AI copy. It can only use numbers the dashboard has, and it saves the result as a Gmail draft. It never sends. A person reads every email before a client does.",
       "I was the product owner, not the programmer. I set the requirements from what had gone wrong the year before, made every product decision, set up access to every platform, tested against real numbers, and approved every change. Claude Code wrote the code, backed by an offline suite of about 500 tests, and I read the parts that mattered as we worked through problems."
     ],
     flow:[
@@ -302,27 +336,27 @@ const BUILDS = [
       body:["On one account, the combined spend and sales projections showed the client and me that the daily spend plan would leave topline revenue short, so we agreed to spend past the plan on Sunday and Cyber Monday. Cyber Monday became the highest-grossing day in that retailer's history. On another, spend took off in the early hours of Cyber Monday despite a seasonality adjustment. The dashboard showed it the moment I logged on, and it was fixed that morning before it wrecked the day's plan. Budget-cap alerts caught campaigns trending toward their caps several times over the week.","Every team member used it through Cyber 5, for about $1 in AI cost. The report builder's data checks stopped five drafts on stale or early data, and no known data errors reached clients. I used it for every client update I sent: 13 drafts at a median of 13 minutes each, including my own review and notes, against 30 to 45 minutes by hand. Net of the attempts that never became drafts, that was about 3 to 6 hours back over five days, measured against my own estimate of the hand-written time. It was built for one season, and it made the case for a permanent, lighter version."]
     },
     honest:{
-      h:"What I would do differently",
-      p:"Two things. I modeled the report builder on my own reporting, and that is mostly who used it: every teammate had the dashboard open during Cyber 5, but most kept writing their emails their own way, so all 13 of the builder's drafts were mine. Next time I would bring the other writers in before locking the format. And the alerts were too loud. The budget-cap catches were real, but 230 alerts fired during Cyber 5 and most cleared on their own before anyone needed to act. Alerts that fire that often get tuned out, so I would set thresholds on real data during the dry run instead of launching with the defaults."
+      h:"What I'd do differently",
+      p:"Two things. I modeled the report builder on my own reporting, and that is mostly who used it: every teammate had the dashboard open during Cyber 5, but most kept writing their emails their own way, so all 13 of the builder's drafts were mine. Next time I'd bring the other writers in before locking the format. And the alerts were too loud. The budget-cap catches were real, but 230 alerts fired during Cyber 5 and most cleared on their own before anyone needed to act. Alerts that fire that often get tuned out, so I'd set thresholds on real data during the dry run instead of launching with the defaults."
     }
   },
 
   {
-    slug:"calibmetrics",
+    slug:"calibmetrics", featured:true,
     name:"CalibMetrics",
     kind:"Google Workspace add-on",
-    blurb:"The agency paid $40,000 a year for a reporting connector that could not read the one data source the strategy actually ran on. I made the replacement.",
+    blurb:"The agency paid $40,000 a year for a reporting connector that couldn't read the data source our strategy ran on. I made the replacement, and it now checks its own numbers against the source twice a day.",
     meta:{ "Stack":"Apps Script, REST", "Built":"3 months, 2026", "Status":"Company-wide, 18 clients" },
-    sub:"Replacing a $40,000 a year reporting vendor with an add-on that reads the platform the vendor could not.",
+    sub:"Replacing a $40,000 a year reporting vendor with an add-on that reads the platform the vendor couldn't.",
     spec:{ "Type":"Google Workspace add-on, private Marketplace", "Stack":"Apps Script, JavaScript, REST API, Google Sheets, GitHub, clasp, Node.js tests, Playwright", "Shipped":"July 2026, full rollout August 1", "Built with":"Claude and Claude Code, with me reviewing, merging and deploying every change" },
     problem:[
       "Every client report at the agency was assembled from two places that disagreed with each other. Ad platform numbers came out of a paid connector at $40,000 a year. The numbers the strategy team actually made decisions on came out of the agency's own attribution platform, which the connector had no integration for.",
-      "So the reporting workflow was: pull what the connector could reach, then open a second system, then reconcile by hand. Every account. Every month. The two sets of numbers were built on different attribution, so the reconciling was judgment work, not clerical work, and it fell on the people whose time was worth the most.",
-      "Nobody was going to fix this. The connector vendor had no reason to build an integration for a platform with one customer, and the agency had no engineering team to build one for itself."
+      "So the reporting workflow was: pull what the connector could reach, open a second system, and reconcile by hand, for every account, every month. The two sets of numbers were built on different attribution, so the reconciling was judgment work, not clerical work, and it fell on the people whose time was worth the most.",
+      "The connector vendor had no reason to build an integration for a platform with one customer, and the agency had no engineering team to build one itself."
     ],
     built:[
       "A Google Workspace add-on that pulls attribution data directly into the sheet where the report already lives. A strategist opens a client's reporting workbook, picks a date range and a set of accounts from a sidebar, and the data arrives in the sheet with the same attribution model the strategy is built on.",
-      "The part that made it usable rather than clever was auto-discovery. It reads each sheet's channel blocks from their headers, lists the accounts the agency's key can see, and finds the campaigns running in a channel for a date range, so a new client is set up with a row in a control sheet instead of a code change.",
+      "Auto-discovery is what made it usable. It reads each sheet's channel blocks from their headers, lists the accounts the agency's key can see, and finds the campaigns running in a channel for a date range, so a new client is set up with a row in a control sheet instead of a code change.",
       "The part that made it trustworthy came later: a layer that checks the sheets against the source every day and repairs what has drifted, usually before anyone has to report it."
     ],
     flow:[
@@ -331,11 +365,11 @@ const BUILDS = [
       ["Authenticated pull","Requests go to the attribution platform's REST API with credentials held in <code>PropertiesService</code>, never in the sheet or the source."],
       ["Shaping and write","Responses are normalized into a flat table and written to named ranges in one batched <code>setValues</code> call rather than cell by cell, which is the difference between a two second pull and a two minute one."],
       ["Scheduled refresh","Ten time-driven triggers, timed to the attribution platform's own data syncs, refresh every raw data tab and every recurring pull three times a day, so a workbook is current before anyone opens it. Failed calls retry, a follow-up sweep re-runs only what failed, a run that dies partway is restarted, and a long run hands the rest to a continuation run instead of hitting the time limit."],
-      ["Recurring pulls","A scheduler layer lets a user save a pull definition and have it repeat, which is what turned the tool from a fetcher into infrastructure. 88 are running today."],
+      ["Recurring pulls","A scheduler layer lets a user save a pull definition and have it repeat. That's when people stopped pulling data by hand. 88 are running today."],
       ["Anchored targets","Each recurring pull is pinned to its block of data with hidden Developer Metadata on the block's row and column. When someone inserts or deletes rows or columns in a client sheet, the pull follows its data instead of writing to a cell the data has left. If an anchor is ever lost, a date guard stops the run before anything is written."],
       ["Checking against the source","Every run writes to a run log. Twice a day, each sheet's totals for yesterday and month to date are compared with the attribution platform, and anything that has drifted goes into a repair queue. The engine re-pulls the drifting range every 15 minutes and checks the result against the source again before it counts as fixed. A deeper sweep covers 13 months of history the daily runs no longer touch."],
       ["Support runs","Scheduled Claude runs read the run and error logs, run a triage script, queue repairs, and email me only when something needs a person. They ran hourly through Cyber 5. Anyone on the team can also press Check This Sheet to compare a sheet with the source and queue a fix."],
-      ["Configuration, not code","Every deployment setting, from file IDs to the API key, lives in Script Properties, so the code holds nothing agency-specific. Adding a client is a configuration change, not a code change."]
+      ["Configuration, not code","Every deployment setting, from file IDs to the API key, lives in Script Properties, so the code holds nothing agency-specific. Adding a client means adding a row."]
     ],
     outcome:{
       big:"A $40,000 a year contract retired, and company-wide adoption inside two weeks.",
@@ -343,27 +377,27 @@ const BUILDS = [
       "Today it keeps 18 client accounts current: 23 raw data tabs and 88 recurring pulls, each refreshed three times a day. Since mid-November the checking layer has queued 307 repairs, all but five of them on its own, and 266 were re-pulled and verified against the source. When the attribution platform moved its API to a new domain and every pull broke, the fix shipped the same night. The code now carries 238 automated tests and 31 merged pull requests since late October."]
     },
     honest:{
-      h:"What I would do differently",
-      p:"I built it to pull data correctly, not to notice when the data stopped being correct. A sheet is a snapshot, and the platform behind it keeps moving: late data, restated history, regrouped channels, outages. By mid-November there had been 10 confirmed cases since August where a number in a client sheet went wrong after a pull that was right when it ran, and in most of them a person caught it on deadline. The fix was almost never code, just a re-pull. Next time the run log, the check against the source and the re-pull-and-verify step come on day one, before features.</p><p>The other lesson came from the same habit of skipping what had not broken yet. I built for three months with no version control and no tests, and on October 20 a column change left a recurring pull one column off its data. It read revenue as dates and backfilled 20,746 rows of junk going back to 1970. After that I added a date guard, a run lock and log redaction, anchored every pull to its data, and moved the code into a private GitHub repository with tests. Since mid-November every code change goes through a pull request with the test suite run before merge, and I review, merge and deploy each one by hand. Two urgent fixes before that went into the live editor first and the repository after, which taught me that keeping production and the repository identical only works if hotfixes take the same path."
+      h:"What I'd do differently",
+      p:"I built it to pull data correctly, not to notice when the data stopped being correct. A sheet is a snapshot, and the platform behind it keeps moving: late data, restated history, regrouped channels, outages. By mid-November there had been 10 confirmed cases since August where a number in a client sheet went wrong after a pull that was right when it ran, and in most of them a person caught it on deadline. The fix was almost never code, just a re-pull. Next time the run log, the check against the source and the re-pull-and-verify step come on day one, before features.</p><p>The other lesson came from the same habit of skipping what hadn't broken yet. I built for three months with no version control and no tests, and on October 20 a column change left a recurring pull one column off its data. It read revenue as dates and backfilled 20,746 rows of junk going back to 1970. After that I added a date guard, a run lock and log redaction, anchored every pull to its data, and moved the code into a private GitHub repository with tests. Since mid-November every code change goes through a pull request with the test suite run before merge, and I review, merge and deploy each one by hand. Two urgent fixes before that went into the live editor first and the repository after, which taught me that keeping production and the repository identical only works if hotfixes take the same path."
     }
   },
 
   {
-    slug:"highlighted",
+    slug:"highlighted", featured:true,
     name:"Highlighted",
     kind:"React application",
-    blurb:"Google's AI shopping surfaces read product data differently than classic Shopping does. Client catalogs had the relevant fields empty, and no tool generated them at catalog scale.",
+    blurb:"Google's AI shopping surfaces read product data differently from classic Shopping, and the fields they lean on were empty across our clients' catalogs. Nothing filled them at catalog scale, so I made a tool that does.",
     meta:{ "Stack":"React, GMC spec", "Scale":"10,000+ SKUs", "Status":"Live on client catalogs" },
     sub:"Generating the product data attributes that decide whether a catalog shows up in AI shopping results.",
     spec:{ "Type":"React application", "Stack":"React, JavaScript, Merchant Center feed spec", "Scale":"Over 10,000 SKUs processed", "Status":"Deployed live, second build requested" },
     problem:[
-      "Google's AI-driven shopping surfaces do not read a product feed the way classic Shopping did. They lean on supplemental attributes, <em>product_highlight</em> and <em>product_detail</em> among them, that describe a product in structured, machine-legible terms rather than leaving it to a title and a description.",
-      "Across the catalogs I was responsible for, those fields were empty. Not wrong, empty. Which meant thousands of products were being interpreted from a title string while competitors handed the same surfaces a structured answer.",
-      "Filling them by hand is not a real option at ten thousand products, and the feed platforms did not generate them. So the choice was to leave the fields blank and hope, or build something."
+      "Google's AI-driven shopping surfaces don't read a product feed the way classic Shopping did. They lean on supplemental attributes, <em>product_highlight</em> and <em>product_detail</em> among them, that describe a product in structured, machine-legible terms rather than leaving it to a title and a description.",
+      "Those fields were blank on every catalog I ran, so Google was reading thousands of products from the title alone while competitors handed the same surfaces a structured answer.",
+      "Filling them by hand isn't a real option at ten thousand products, and the feed platforms didn't generate them. So the choice was to leave the fields blank and hope, or build something."
     ],
     built:[
       "A React application that takes existing feed data, derives supplemental attributes for each product, validates them against the Merchant Center specification, and outputs a supplemental feed ready to upload.",
-      "The generation is the interesting half, but the validation is the half that made it safe to run on a live catalog. A malformed supplemental feed does not fail loudly, it quietly gets ignored or, worse, gets products disapproved, and finding out a week later across ten thousand items is not a recoverable position."
+      "Validation is what made it safe to run on a live catalog. A malformed supplemental feed doesn't fail loudly, it quietly gets ignored or, worse, gets products disapproved, and finding out a week later across ten thousand items isn't a recoverable position."
     ],
     flow:[
       ["Feed ingest","Reads the client's existing primary feed and normalizes fields across the variations different platforms export."],
@@ -374,51 +408,51 @@ const BUILDS = [
     ],
     outcome:{
       big:"One client channel's platform-reported revenue tripled week over week after deployment, with no other changes made.",
-      body:"Over 10,000 SKUs processed. The client asked for a second, branded build for a different property, which is the only endorsement that actually means anything."
+      body:"Over 10,000 SKUs processed. The client then asked for a second, branded build for another of their sites."
     },
     honest:{
-      h:"What I would do differently",
-      p:"I built generation first and validation second, which meant the first real run produced output I could not safely upload and had to be reworked. On anything touching a live catalog the constraint layer should exist before the thing that produces the content, because the constraints are the part you cannot negotiate with."
+      h:"What I'd do differently",
+      p:"I built generation first and validation second, which meant the first real run produced output I couldn't safely upload and had to be reworked. On anything touching a live catalog the constraint layer should exist before the thing that produces the content."
     }
   },
 
   {
-    slug:"loose-ends",
+    slug:"loose-ends", featured:true,
     name:"Loose Ends",
     kind:"Multi-source agent system",
-    blurb:"I do not have a prioritization problem. I have a capture problem. Every tool built for this loses because it asks you to type the thing in.",
+    blurb:"Three scheduled agents that read my email, texts and reminders for things I said I'd do, then keep asking until I close each one. Most to-do tools fail because you have to type the task in. This one reads what I already wrote.",
     meta:{ "Stack":"Scheduled agents", "Sources":"Gmail, iMessage, Reminders", "Status":"Running since Sept 2026" },
     sub:"Three unattended agents that read what I already wrote and surface what I already promised.",
     spec:{ "Type":"Multi-source agent system", "Sources":"Gmail, iMessage, Apple Reminders", "Schedule":"Three unattended runs daily", "Manual entry":"None" },
     problem:[
-      "The commitments that go missing are not the ones on a list. They are the ones made in a sentence at the end of an email, or in a text on a Saturday, or halfway through a call. By the time they would have gone on a list, they have already been forgotten.",
-      "Every task tool I had tried failed the same way. Each one was a novelty that required me to go somewhere I did not already go and type in something I had already said. The tools were fine. The handoff was the defect.",
-      "So the requirement was narrow and non-negotiable: zero manual entry. If the system needs me to tell it something, it has already failed."
+      "The commitments that go missing aren't the ones on a list. They are the ones made in a sentence at the end of an email, or in a text on a Saturday, or halfway through a call. By the time they would have gone on a list, they have already been forgotten.",
+      "Every task tool I had tried failed the same way: it needed me to go somewhere I didn't already go and type in something I had already said.",
+      "So the one hard requirement was zero manual entry."
     ],
     built:[
       "Three scheduled agents, running morning, late afternoon, and night, that read the places I already write: email, messages, and my own reminders. They extract commitments, score their confidence, drop anything already acknowledged, and surface what is left.",
-      "Two design decisions did most of the work. First, delivery goes to a native Apple Reminders list plus a three-line text, because a full list read as a wall of text I would learn to ignore. Second, an item does not expire quietly. It keeps surfacing until I explicitly acknowledge it, because silent expiry is how the previous attempts failed without telling me."
+      "Two design decisions did most of the work. First, delivery goes to a native Apple Reminders list plus a three-line text, because a full list read as a wall of text I'd learn to ignore. Second, an item doesn't expire quietly. It keeps surfacing until I explicitly acknowledge it, because silent expiry is how the previous attempts failed without telling me."
     ],
     flow:[
       ["Source read","Each run reads Gmail, iMessage, and Apple Reminders across a rolling window. Read-only access, scoped deliberately."],
       ["Extraction","Language that signals a commitment gets pulled out with the surrounding context, so an item arrives with enough to be recognizable rather than as a bare fragment."],
       ["Confidence scoring","Each candidate gets a confidence score. Below threshold it is dropped rather than shown, because a nag system that cries wolf gets muted within a week."],
-      ["Dedupe against acknowledged","Anything previously acknowledged is suppressed, so the same item does not resurface after it is handled."],
+      ["Dedupe against acknowledged","Anything previously acknowledged is suppressed, so the same item doesn't resurface after it is handled."],
       ["Two-channel delivery","Survivors land in an Apple Reminders list, plus a three-line text ping at 9:00am, 4:30pm, and 10:00pm."],
       ["Explicit close","An item stays live until acknowledged. Nothing disappears on its own."]
     ],
     outcome:{
       big:"96 commitments captured in seven weeks, 86 closed, with no manual entry.",
-      body:"It is the only system of this kind I have built that survived past the first week, and the reason is the constraint rather than the code: it never asks me to do the thing I was never going to do."
+      body:"It's the only system of this kind I've kept using past the first week, because I never have to type anything into it."
     },
     honest:{
-      h:"What I would do differently",
-      p:"The schedule assumed the machine would be awake, and it was not always. When the Mac slept through a run time, the run fired late, and a 9:00am nudge that shows up at lunch is a different product than the one I designed. The fix was a scheduled system wake ahead of each run. The scope freeze earned its keep: I held off changing anything until real data existed, and seven weeks of it is what surfaced the problem. Next time I would design for the host being absent from the first run, not just the user."
+      h:"What I'd do differently",
+      p:"The schedule assumed the machine would be awake, and it wasn't always. When the Mac slept through a run time, the run fired late, and a 9:00am nudge that shows up at lunch is a different product than the one I designed. The fix was a scheduled system wake ahead of each run. The scope freeze earned its keep: I held off changing anything until real data existed, and seven weeks of it is what surfaced the problem. Next time I'd design for the host being absent from the first run, not just the user."
     }
   },
 
   {
-    slug:"disapproval-monitor",
+    slug:"disapproval-monitor", short:"A weekday check of every client's product feed that emails the two people who own the client when disapprovals jump.",
     name:"Disapproval Monitor",
     kind:"Agency-wide alerting",
     blurb:"A product feed can lose most of its approved items in a day because of a site change nobody at the agency made. The first sign should not be the revenue report.",
@@ -427,14 +461,14 @@ const BUILDS = [
     spec:{ "Type":"Scheduled alerting script", "Runs in":"Google Ads, at the manager account level", "Cadence":"Weekdays, 8 to 9am", "Recipients":"Each client's strategy director and account manager" },
     problem:[
       "Shopping campaigns run on the product feed, and the feed can break from the client's side. A site release, a template change, a third-party script: any of them can push a large share of a catalog into disapproval overnight, and the campaigns keep running on whatever is left.",
-      "Merchant Center reports the disapprovals, but nobody opens Merchant Center every morning for every client. In practice the first signal tends to be a drop in revenue, which is late and does not say why."
+      "Merchant Center reports the disapprovals, but nobody opens Merchant Center every morning for every client. In practice the first signal tends to be a drop in revenue, which is late and doesn't say why."
     ],
     built:[
       "A script that runs every weekday morning across the agency's client accounts, compares each account's disapproved item count to the prior day, and alerts when the jump is large enough to matter.",
       "Alerts go to the people who own that client, read from the client roster the agency already keeps. I deliberately left myself off the alerts and skipped a daily digest, so the only thing that arrives is the thing that needs action."
     ],
     flow:[
-      ["Scheduled run","Runs weekday mornings inside Google Ads, so it does not depend on anyone's laptop being awake."],
+      ["Scheduled run","Runs weekday mornings inside Google Ads, so it doesn't depend on anyone's laptop being awake."],
       ["Client roster","Reads a sheet mapping each client to the account to monitor and its strategy director and account manager. Only accounts on the roster are checked, since not every linked Merchant Center account is still active."],
       ["Day-over-day compare","Pulls each account's disapproved item count and compares it to the previous day."],
       ["Threshold","Only a large uptick triggers an alert. Normal daily churn in disapprovals stays quiet."],
@@ -446,27 +480,26 @@ const BUILDS = [
       body:"It has already flagged a few real feed issues, each one sent by email to the people responsible for that client, without anyone having to go looking."
     },
     honest:{
-      h:"What I would do differently",
+      h:"What I'd do differently",
       p:"My first version used Apps Script and the Merchant API, which required verifying the agency's own website in Merchant Center while that site was going through changes. Moving to a Google Ads script at the manager account removed that dependency entirely. I picked the API before checking the access it needed, and the access turned out to be the real constraint. It also runs inside the ad platform rather than on my machine, which is a lesson the daily scorecard taught me."
     }
   },
 
   {
-    slug:"daily-scorecard",
+    slug:"daily-scorecard", short:"A client's daily performance, rendered as a scorecard image and posted in their Slack after I review it.",
     name:"Daily Scorecard",
     kind:"Client-facing automation",
-    blurb:"A client asked for daily performance in Slack. Not a link to a dashboard. The number, in the channel, where the conversation already was.",
+    blurb:"A client asked for daily numbers posted in their Slack channel, because nobody on their team was going to click a dashboard link.",
     meta:{ "Stack":"API, render, review", "Cadence":"Daily", "Status":"Reviewed, sent daily" },
-    sub:"Fetch, render, review, send. A daily performance image in a client's Slack, with a human check before it goes out.",
+    sub:"A daily performance image in a client's Slack, with a human check before it goes out.",
     spec:{ "Type":"Client reporting pipeline", "Stack":"Attribution API, HTML render", "Cadence":"Daily", "Requested by":"The client" },
     problem:[
-      "A client wanted their paid channel performance every morning: spend, sessions, clicks, compared against the same day last year, adjusted for the day of week. Reasonable ask.",
-      "The part that mattered was the delivery. They did not want a link. A link is a decision to click, and a decision to click on a Tuesday morning is a decision not taken. They wanted the numbers visible in the Slack channel where their team already talked about performance.",
-      "Which turned a reporting problem into a delivery problem, and the delivery problem turned out to be the hard one."
+      "A client wanted their paid channel performance every morning: spend, sessions and clicks, compared against the same day last year and adjusted for the day of week.",
+      "The part that mattered was the delivery. They didn't want a link, because a link on a busy Tuesday morning goes unclicked. They wanted the numbers visible in the Slack channel where their team already talked about performance.",
     ],
     built:[
-      "A pipeline that pulls the numbers, renders them as a designed scorecard image, and puts that image directly into the client's Slack channel. No link, no dashboard, no login.",
-      "The delivery step is where I changed my mind. The first version posted on its own, using computer-use control of the signed-in Slack desktop app, because the available Slack integration had no file upload. It worked. But a number that lands in a client's channel is a number the client acts on, and I wanted to read it before they did and add the context a template cannot know. So the pipeline now stops at a finished image, and I send it after a review."
+      "A pipeline that pulls the numbers, renders them as a designed scorecard image, and puts that image directly into the client's Slack channel.",
+      "The delivery step is where I changed my mind. The first version posted on its own, using computer-use control of the signed-in Slack desktop app, because the available Slack integration had no file upload. It worked. But a number that lands in a client's channel is a number the client acts on, and I wanted to read it before they did and add the context a template can't know. So the pipeline now stops at a finished image, and I send it after a review."
     ],
     flow:[
       ["Data pull","Requests spend, sessions, and clicks by channel from the attribution API, for yesterday and the day-adjusted equivalent a year prior."],
@@ -476,16 +509,16 @@ const BUILDS = [
     ],
     outcome:{
       big:"Sent every day, in the client's channel, with a human check on every one.",
-      body:"It was requested by the client rather than proposed to them, which is a better signal about the problem than anything I could say about the solution. The automation was never the point. The number arriving where the conversation already happens was."
+      body:"The client asked for it; I didn't pitch it. What made it work was where the number showed up, in the channel where their team already talks about performance, more than the automation behind it."
     },
     honest:{
-      h:"What I would do differently",
-      p:"I automated delivery before I had decided whether delivery should be automated. I spent real effort on unattended posting, including a weekend approval path through a phone-initiated session that turned out to be impossible because those sessions cannot be granted screen control. Then I removed the unattended step anyway, because I wanted a review before anything reached the client. Next time I would decide where the human belongs in the loop first, and automate everything up to that point."
+      h:"What I'd do differently",
+      p:"I automated delivery before I had decided whether delivery should be automated. I spent real effort on unattended posting, including a weekend approval path through a phone-initiated session that turned out to be impossible because those sessions can't be granted screen control. Then I removed the unattended step anyway, because I wanted a review before anything reached the client. Next time I'd decide where the human belongs in the loop first, and automate everything up to that point."
     }
   },
 
   {
-    slug:"agency-automations",
+    slug:"agency-automations", short:"Three scheduled jobs across Gmail, Monday.com and Fathom that cover the work that used to depend on someone remembering. About 175 hours a year back.",
     name:"Agency Automations",
     kind:"Three scheduled jobs",
     blurb:"Three unattended jobs that hold the parts of agency operations that depend on somebody remembering.",
@@ -493,41 +526,45 @@ const BUILDS = [
     sub:"Email auditing, progress digests, and call routing, running on a schedule with nobody watching.",
     spec:{ "Type":"Three scheduled automations", "Systems":"Gmail, Monday.com, Fathom", "Cadence":"Twice weekly and nightly", "Running since":"June 2026, with regular maintenance checks" },
     problem:[
-      "Agency work fails in the gaps between systems, not inside them. A client email goes eleven days without a reply because it was read on a phone and never actioned. A commitment made on a call never becomes a task because the call summary lives in one tool and the task board lives in another. Account status is known by whoever happens to be asked.",
-      "None of these are hard problems. They are all the same problem: something true in one system needs to be true in another, and the bridge is a person remembering. People are bad bridges. They are especially bad bridges in Q4."
+      "A client email goes eleven days without a reply because it was read on a phone and never actioned. A commitment made on a call never becomes a task because the call summary lives in one tool and the task board lives in another. Account status is known by whoever happens to be asked.",
+      "Each of these comes down to someone remembering to copy a thing from one tool to another, and in Q4 nobody does."
     ],
     built:[
-      "<strong>Client email auditor.</strong> Scans Gmail twice a week for client threads that have gone quiet and for commitment language in my own sent mail. Flags what is stale and what I said I would do.",
-      "<strong>Account manager progress digest.</strong> Reads Monday.com boards twice a week and produces a digest of where each account actually stands, so status is a thing that arrives rather than a thing that gets asked for.",
+      "<strong>Client email auditor.</strong> Scans Gmail twice a week for client threads that have gone quiet and for commitment language in my own sent mail. Flags what is stale and what I said I'd do.",
+      "<strong>Account manager progress digest.</strong> Reads Monday.com boards twice a week and produces a digest of where each account actually stands, so I don't have to ask.",
       "<strong>Call-to-board pipeline.</strong> Runs nightly, reads meeting summaries and action items out of Fathom, and routes each to the correct client board."
     ],
     flow:[
       ["Client email auditor","Tuesday and Friday, 7:00am. Reads Gmail thread content across client addresses, not just subject lines, and flags stale threads plus commitment language in sent mail."],
       ["Progress digest","Tuesday and Friday, 6:45am. Pulls Monday.com board state and composes a per-account status digest."],
-      ["Call routing","Nightly, 2:30am. Reads Fathom call summaries and action items and writes them to the matching client board."],
-      ["No human in the loop","All three run on schedule with no trigger, no approval, and no supervision. If they need me to start them, they do not solve the problem they exist for."]
+      ["Call routing","Nightly, 2:30am. Reads Fathom call summaries and action items and writes them to the matching client board."]
     ],
     outcome:{
       big:"Running since June, and roughly 175 hours a year back.",
-      body:"The time is real but it is the second-order effect that matters: the failure mode these were built against is a client thread going quiet, and that has stopped being something I find out about late. I also check in on all three on a regular schedule, the way I would any production system: confirm each one still runs, still reads the right inboxes and boards, and still lands where it should. Those check-ins are where small drift, like a board that has been replaced, gets caught before it turns into a missed task."
+      body:"The time is real but it is the second-order effect that matters: the failure mode these were built against is a client thread going quiet, and that has stopped being something I find out about late. I also check in on all three on a regular schedule, the way I'd check anything that runs unattended: confirm each one still runs, still reads the right inboxes and boards, and still lands where it should. Those check-ins are where small drift, like a board that has been replaced, gets caught before it turns into a missed task."
     },
     honest:{
-      h:"What I would do differently",
-      p:"I built these as three separate jobs, which was right for shipping and wrong for maintaining. They read overlapping sources with three separate extraction paths, so a change to how commitments are recognized has to be made three times. The next version consolidates the reading layer and leaves only the delivery separate."
+      h:"What I'd do differently",
+      p:"I built these as three separate jobs, which was quick to launch and is a pain to maintain. They read overlapping sources with three separate extraction paths, so a change to how commitments are recognized has to be made three times. The next version consolidates the reading layer and leaves only the delivery separate."
     }
   }
 ];
 
 const RESULTS = [
   {
-    head:"Revenue up <b>9%</b> on <b>46%</b> less ad spend",
+    head:"Revenue up <b>11%</b> on <b>39%</b> less ad spend",
     who:"Client, storage and equipment retailer",
-    body:"Net profit on the account improved by over 1,100%. The account had been buying volume; it was rebuilt around what was actually profitable, through feed restructuring and campaign consolidation."
+    body:"The client was ready to leave two months in. I rebuilt the account around what was actually profitable, through feed restructuring and campaign consolidation. From January through November 2026, revenue rose 11% over the same months of 2025 while ad spend fell 39%, and net profit on the account went from $34,405 to $479,721. They're still a client."
+  },
+  {
+    head:"Found the <b>fake revenue</b> steering a client's bidding",
+    who:"Client, ecommerce supplies retailer",
+    body:"Google Ads showed the client's Shopping conversion value falling about 41% from one month to the next while their real orders and revenue held steady. After ruling out goal settings and Merchant Center, I traced it to a tag bug: refreshing the order confirmation page fired a second conversion, so a handful of days carried revenue that never happened. The client's own order data confirmed it. On Google's default reporting, most of the drop disappeared once those days were excluded. The tag was fixed, and the account moved off automated bidding that had been learning from the fake days."
   },
   {
     head:"<b>$1.4M</b> in net profit held through a falling year",
     who:"Client, craft and hobby retailer",
-    body:"September is their largest month of the year. Net profit came in level against the prior September while top-line revenue fell $500,000 and ad spend ran $190,000 lighter. Defending profit through a revenue decline is a different exercise than growing it in a good year."
+    body:"September is their biggest month. Net profit matched the prior September while top-line revenue fell $500,000 and ad spend ran $190,000 lighter."
   },
   {
     head:"A lost client returned, and <b>brought a second brand</b>",
@@ -535,9 +572,9 @@ const RESULTS = [
     body:"The account left following an acquisition. Six months later they came back, and brought another brand in the portfolio with them. Combined net profit grew 11%."
   },
   {
-    head:"<b>$70M to $94M</b> in annual revenue over three years",
+    head:"Three years on an account that grew <b>$70M to $94M</b>",
     who:"Client, cycling retailer",
-    body:"Paid acquisition across Google, Microsoft, Meta, and YouTube through a period of category-wide contraction, with budgets peaking above $3M in a single month."
+    body:"I ran paid acquisition across Google, Microsoft, Meta and YouTube through a period of category-wide contraction, with budgets peaking above $3M in a single month, while the client's annual revenue grew from $70M to $94M."
   }
 ];
 
@@ -550,27 +587,35 @@ const DESC = document.querySelector('meta[name="description"]').content;
 const setMeta = (sel,v) => document.querySelectorAll(sel).forEach(m=>m.setAttribute('content',v));
 
 function buildIndexHTML(){
-  return BUILDS.map(b=>`
+  const also = BUILDS.filter(b=>!b.featured);
+  return BUILDS.filter(b=>b.featured).map(b=>`
     <a class="build rise" href="#/${b.slug}">
       <h3>${b.name} <span class="kind">${b.kind}</span></h3>
       <p>${b.blurb}</p>
       <div class="meta">
         ${Object.entries(b.meta).map(([k,v])=>`<div>${k}<b>${v}</b></div>`).join('')}
       </div>
-    </a>`).join('');
+    </a>`).join('') + (also.length ? `
+    <div class="also rise"><h4>Also running</h4>
+      ${also.map(b=>`<a href="#/${b.slug}"><b>${b.name}</b><span>${b.short}</span></a>`).join('')}
+    </div>` : '');
 }
 
 function home(){
   return `
   <div class="hero">
     <div class="shell">
-      <h1>I run $8.9M a year in ad spend. I also build the software that runs it.</h1>
+      <p class="eyebrow">Open to applied AI, solutions and implementation roles. Remote.</p>
+      <h1>I run $8.9M a year in ad spend. I also build the tools my team runs it on.</h1>
       <div class="rule"></div>
-      <p>Eight years in ecommerce performance marketing, currently Strategy Director across six retail clients. Somewhere in there I stopped waiting for the tools to exist.</p>
+      <div class="lead">
+      <p>Strategy Director at an ecommerce performance agency, eight years into a marketing career. This year I used Claude and Claude Code to build the tools the agency now runs on, from a holiday dashboard with an AI report writer to the add-on that replaced a $40,000 vendor. I know the customer's job because I still do it.</p>
+      <a class="shot" href="#/holiday-dashboard"><span class="f"><img src="hero-dashboard.jpg" alt="The Holiday Dashboard overview: spend so far today across platforms, and one card per client showing spend against plan, projected end-of-day spend and pacing status" width="1440" height="645" fetchpriority="high"></span><span class="c">Holiday Dashboard, demo copy with invented clients and numbers. See how it works.</span></a>
+      </div>
       <div class="proof">
         <div class="pf">
           <div class="n"><b>$40,000</b> a year</div>
-          <p>Reporting vendor contract retired and replaced with an add-on I built. Company-wide in two weeks.</p>
+          <p>A reporting vendor's contract, retired. The add-on I made to replace it was in use company-wide within two weeks.</p>
         </div>
         <div class="pf">
           <div class="n"><b>10,000+</b> SKUs</div>
@@ -578,7 +623,7 @@ function home(){
         </div>
         <div class="pf">
           <div class="n"><b>18</b> clients, one screen</div>
-          <p>A holiday performance dashboard built in three weeks and used by every team member through Cyber 5.</p>
+          <p>A Cyber 5 dashboard with an AI report writer, built in three weeks and used by everyone on the team.</p>
         </div>
       </div>
     </div>
@@ -587,8 +632,8 @@ function home(){
   <section id="work">
     <div class="shell">
       <div class="sechead">
-        <h2>What I have built</h2>
-        <div class="note">Each one exists because something was broken or expensive<br>and nobody else was going to fix it.</div>
+        <h2>What I've built</h2>
+        <div class="note">Built with Claude and Claude Code. I set the requirements,<br>test on real data, and approve every change.</div>
       </div>
       <div class="builds">${buildIndexHTML()}</div>
     </div>
@@ -610,7 +655,7 @@ function home(){
             <p>${r.body}</p>
           </div>`).join('')}
       </div>
-      <p class="scrub">Client names are withheld under agency confidentiality. Figures are unmodified and come from reconciled revenue, not modeled attribution.</p>
+      <p class="scrub">Client names are withheld under agency confidentiality. Revenue and profit figures come from reconciled client revenue, not modeled attribution.</p>
     </div>
   </section>
 
@@ -619,11 +664,10 @@ function home(){
       <div class="sechead"><h2>About</h2><div class="note">Miamisburg, Ohio. Remote since 2020.</div></div>
       <div class="aboutgrid">
         <div>
-          <p class="lede" style="color:#DCE6E1">Most of what I have built started the same way. Something was broken or expensive, it had been that way for a while, and it was clear nobody was going to fix it.</p>
-          <p>CalibMetrics exists because a $40,000 a year contract was doing a worse job than a thing I could build. The holiday dashboard exists because the busiest five days of the year were run on copy, paste and screenshots. Highlighted exists because thousands of products were invisible to a surface that was about to matter and no tool filled the gap. Loose Ends exists because I forget things, and every product built for that problem asks you to remember to use it.</p>
-          <p>The marketing came first. I have spent eight years running paid acquisition for ecommerce retailers, and I am currently Strategy Director at a performance marketing agency, responsible for strategy across six clients, two account managers, and $8.9M in annual media. That work is where the problems come from. I am not a developer who learned marketing. I am the person who knew exactly which thing was broken and decided to stop waiting.</p>
-          <p>My degree is in Communication Technology and New Media from <strong>Ohio State</strong>, specialized in Human-Computer Interaction, which is a longer way of saying that how people and systems meet has been the interesting question since before it was the job.</p>
-          <p>Outside of work I am offensive coordinator for a fourth grade football team and sit on the board as game day coordinator. Same instinct, different Saturday.</p>
+          <p class="lede" style="color:#DDE3EE">I'm a marketer first. For eight years I've worked on the problems ecommerce teams actually have, and lately I've been building the tools to fix them myself.</p>
+          <p>I'm Strategy Director at a performance marketing agency, responsible for six clients, two account managers and <strong>$8.9M a year in media</strong>. Every build on this page started there. CalibMetrics replaced a $40,000 contract that couldn't read our own data. The holiday dashboard replaced a Cyber 5 run on copy, paste and screenshots. Highlighted filled in product data that thousands of listings were missing. Loose Ends exists because I forget things.</p>
+          <p>I build with Claude and Claude Code. I write the requirements, make the tradeoffs, get access to the systems, test against real numbers, and approve every change, and Claude writes most of the code. I'm not a software engineer by training. What I bring is knowing exactly what the person using the tool needs, because it's usually me or someone on my team.</p>
+          <p>My degree is in Communication Technology and New Media from <strong>Ohio State</strong>, with a specialization in Human-Computer Interaction. Outside work I'm the offensive coordinator for a fourth grade football team and the game day coordinator on its board.</p>
         </div>
         <div>
           <div class="portrait" style="padding:0">
@@ -634,7 +678,7 @@ function home(){
             <div>Managed spend<b>$8.9M / year</b></div>
             <div>Clients<b>6</b></div>
             <div>Team<b>2 account managers</b></div>
-            <div>Working in<b>Python, JS, React,<br>Apps Script</b></div>
+            <div>Builds with<b>Claude Code, Apps Script,<br>JavaScript, REST APIs</b></div>
           </div>
         </div>
       </div>
@@ -644,10 +688,11 @@ function home(){
   <section class="contact">
     <div class="shell">
       <h2>Get in touch</h2>
-      <p class="lede quiet" style="margin-top:14px">I am open to solutions engineering, implementation, and technical account roles, and to in-house paid media leadership.</p>
+      <p class="lede quiet" style="margin-top:14px">I'm looking at applied AI, solutions engineering, implementation and technical account roles. Remote, or hybrid around Dayton and Cincinnati.</p>
       <div class="clinks">
         <a href="mailto:myerskd62@gmail.com">myerskd62@gmail.com</a>
         <a href="https://www.linkedin.com/in/kyledavidmyers/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="Kyle_Myers_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
       </div>
     </div>
   </section>`;
@@ -670,23 +715,25 @@ function caseStudy(b){
 
   <div class="csbody">
     <div class="shell">
-      ${b.video ? `<div class="block rise walk">
+     <div class="csgrid"><div>
+      ${b.video ? `<div class="block rise walk" id="cs-walk">
         <h2>Walkthrough</h2>
         <video controls playsinline preload="metadata" src="${b.video}"${b.poster ? ` poster="${b.poster}"` : ''}></video>
         <p class="scrub">Recorded on a demo copy with invented clients and numbers. Narration: Alba, Pocket TTS by Kyutai (CC BY 4.0).</p>
       </div>` : ''}
 
-      <div class="block rise">
+      <div class="block rise" id="cs-problem">
         <h2>The problem</h2>
         <div class="narrow">${b.problem.map(p=>`<p>${p}</p>`).join('')}</div>
       </div>
 
-      <div class="block rise">
+      <div class="block rise" id="cs-built">
         <h2>What I built</h2>
         <div class="narrow">${b.built.map(p=>`<p>${p}</p>`).join('')}</div>
+        ${b.figs ? `<div class="figs">${b.figs.map(f=>`<figure><img src="${f[0]}" width="${f[1]}" height="${f[2]}" loading="lazy" alt="${f[3]}"><figcaption>${f[3]}</figcaption></figure>`).join('')}</div>` : ''}
       </div>
 
-      <div class="block rise">
+      <div class="block rise" id="cs-how">
         <h2>How it works</h2>
         <div class="flow">
           ${b.flow.map((f,n)=>`
@@ -697,7 +744,7 @@ function caseStudy(b){
         </div>
       </div>
 
-      <div class="block rise">
+      <div class="block rise" id="cs-result">
         <h2>What happened</h2>
         <div class="outcome">
           <div class="big">${b.outcome.big}</div>
@@ -705,12 +752,20 @@ function caseStudy(b){
         </div>
       </div>
 
-      <div class="block rise">
+      <div class="block rise" id="cs-lessons">
         <div class="honest">
           <h4>${b.honest.h}</h4>
           <p>${b.honest.p}</p>
         </div>
       </div>
+     </div>
+     <aside class="rail" aria-label="On this page"><div class="railin">
+       <span class="rk">Result</span>
+       <p class="rb">${b.outcome.big}</p>
+       <span class="rk">On this page</span>
+       <nav>${[b.video?['cs-walk','Walkthrough']:null,['cs-problem','The problem'],['cs-built','What I built'],['cs-how','How it works'],['cs-result','What happened'],['cs-lessons',b.honest.h]].filter(Boolean).map(x=>`<a href="#${x[0]}" data-jump="${x[0]}">${x[1]}</a>`).join('')}</nav>
+     </div></aside>
+     </div>
 
       <div class="nextcs">
         <a href="#/${next.slug}">
@@ -721,6 +776,13 @@ function caseStudy(b){
     </div>
   </div>`;
 }
+
+app.addEventListener('click',e=>{
+  const a=e.target.closest('[data-jump]'); if(!a) return;
+  const t=document.getElementById(a.dataset.jump); if(!t) return;
+  e.preventDefault();
+  t.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
+});
 
 function reveal(){
   const els = document.querySelectorAll('.rise');
